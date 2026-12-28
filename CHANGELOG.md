@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 — 2026-12-28
+
+- SageMath 10.10 → 11.0 (automatic upstream update).
+
 ## 1.1.1 — 2026-11-09
 
 - SageMath 10.9 → 10.10 (automatic upstream update).
